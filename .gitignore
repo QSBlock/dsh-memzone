@@ -1,0 +1,6 @@
+﻿node_modules/
+.dsh-memzone/
+*_backup_*
+_pre_err_*/
+_wip_*/
+*.log

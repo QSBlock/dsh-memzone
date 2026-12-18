@@ -1,0 +1,6 @@
+﻿{
+  "meta": {
+    "title": "Memory zones",
+    "description": "Per-workspace, per-session memory files with an injected index and on-demand search."
+  }
+}
